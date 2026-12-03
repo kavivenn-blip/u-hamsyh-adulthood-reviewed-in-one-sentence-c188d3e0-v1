@@ -12,9 +12,8 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "Review: adulthood delivers exactly what it promised \u2014 total "
-    "freedom \u2014 then charges you rent for it, monthly, forever, "
-    "no refunds."
+    "Two stars: adulthood promised freedom, but the main quest is just "
+    'paying bills, doing laundry, and Googling "is this normal" at 2 a.m.'
 )
 
 OUTPUT_PATH = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")

@@ -10,7 +10,7 @@ local check). No network, no dependencies, deterministic output.
 
 The sentence:
 
-> Review: adulthood delivers exactly what it promised — total freedom — then charges you rent for it, monthly, forever, no refunds.
+> Two stars: adulthood promised freedom, but the main quest is just paying bills, doing laundry, and Googling "is this normal" at 2 a.m.
 
 Bounty: https://make.fun — competition
 `u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0`
